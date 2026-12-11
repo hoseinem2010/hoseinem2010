@@ -10,7 +10,10 @@
 ---
 
 
-<img align="right" width="130" src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" alt="Blood dripping animation"/>
+
+<div align="right">
+  <span style="color:#B00020; font-size:42px;">🩸</span>
+</div>
 
 
 ## 🔴 WHO AM I?
