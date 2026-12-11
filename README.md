@@ -9,7 +9,9 @@
 
 ---
 
-<img align="right" width="130" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif"/>
+
+<img align="right" width="130" src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" alt="Blood dripping animation"/>
+
 
 ## 🔴 WHO AM I?
 
