@@ -11,9 +11,11 @@
 
 
 
+
 <div align="right">
-  <span style="color:#B00020; font-size:42px;">🩸</span>
+  <span style="color:#E00020; font-size:55px; text-shadow: 0 0 15px #E00020;">⛧</span>
 </div>
+
 
 
 ## 🔴 WHO AM I?
