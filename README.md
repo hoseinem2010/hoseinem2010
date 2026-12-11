@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:38000A,100:990014&height=220&section=header&text=YOUR_USERNAME&fontSize=55&fontColor=FF2020&fontAlignY=38&animation=fadeIn&desc=THE%20DIGITAL%20UNDERGROUND&descAlignY=60&descSize=15"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:38000A,100:990014&height=220&section=header&text=BloodCore&fontSize=55&fontColor=FF2020&fontAlignY=38&animation=fadeIn&desc=THE%20DIGITAL%20UNDERGROUND&descAlignY=60&descSize=15"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=CC001F&center=true&vCenter=true&width=600&lines=SYSTEM+INITIALIZED...;WELCOME+TO+MY+DIGITAL+WORLD;CODE.+CREATE.+INNOVATE.;ACCESS+GRANTED." />
 
