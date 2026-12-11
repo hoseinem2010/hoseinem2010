@@ -13,7 +13,7 @@
 
 
 <div align="right">
-  <span style="color:#E00020; font-size:55px; text-shadow: 0 0 15px #E00020;">⛧</span>
+  <span style="color:#E00020; font-size:55px; text-shadow: 0 0 15px #E00020;">𓄂𓆃</span>
 </div>
 
 
