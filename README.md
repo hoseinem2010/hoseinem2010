@@ -62,7 +62,7 @@ Think Different. Code Better.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080808&title_color=CC001F&icon_color=CC001F&text_color=FFFFFF&ring_color=990014" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080808&title_color=CC001F&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BloodCore&layout=compact&hide_border=true&bg_color=080808&title_color=CC001F&text_color=FFFFFF" />
 
 </div>
 
@@ -72,7 +72,7 @@ Think Different. Code Better.
 
 <div align="center">
 
-<img width="95%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=080808&ring=CC001F&fire=FF2020&currStreakLabel=CC001F&sideLabels=FFFFFF&dates=999999" />
+<img width="95%" src="https://streak-stats.demolab.com?user=BloodCore&theme=dark&hide_border=true&background=080808&ring=CC001F&fire=FF2020&currStreakLabel=CC001F&sideLabels=FFFFFF&dates=999999" />
 
 </div>
 
